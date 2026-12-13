@@ -1,3 +1,3 @@
 # web-programming
 
-Web programming practice work, organised chapter wise.
+my web programming practice work, chapter wise
